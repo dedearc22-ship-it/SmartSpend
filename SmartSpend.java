@@ -19,6 +19,10 @@ public class SmartSpend {
         if (amount.signum() < 0 || amount.scale() > 2) throw new IllegalArgumentException("Invalid budget.");
         budget = amount;
     }
+    public int categoryCount() {
+    return expenses.size();
+
+}
     public BigDecimal total() {
         BigDecimal sum = BigDecimal.ZERO;
         for (BigDecimal amount : expenses.values()) sum = sum.add(amount);
@@ -69,10 +73,17 @@ public class SmartSpend {
                             if (app.expenses.isEmpty()) System.out.println("No expenses recorded.");
                             for (Map.Entry<String, BigDecimal> e : app.ranked()) System.out.printf("%s: $%.2f%n", e.getKey(), e.getValue());
                             break;
-                        case "3":
-                            System.out.printf("Total: $%.2f%nBudget: $%.2f%nRemaining: $%.2f%n", app.total(), app.budget, app.remaining());
-                            if (app.budget.signum() > 0 && app.remaining().signum() < 0) System.out.println("Over budget!");
-                            break;
+                      case "3":
+    System.out.printf("Total: $%.2f%nBudget: $%.2f%nRemaining: $%.2f%n",
+        app.total(), app.budget, app.remaining());
+
+    System.out.println("Total spending categories: " + app.categoryCount());
+
+    if (app.budget.signum() > 0 && app.remaining().signum() < 0)
+        System.out.println("Over budget!");
+
+    break;
+
                         case "4":
                             System.out.print("Monthly budget: "); app.setBudget(new BigDecimal(in.nextLine().trim())); app.save(); System.out.println("Budget saved."); break;
                         case "5":
