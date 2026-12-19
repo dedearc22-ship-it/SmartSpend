@@ -1,0 +1,10 @@
+PASS: empty map
+PASS: total and category aggregation
+PASS: case normalization
+PASS: highest category
+PASS: sorting
+PASS: budget
+PASS: numeric category rejected
+PASS: negative amount rejected
+PASS: expense persistence
+PASS: budget persistence
