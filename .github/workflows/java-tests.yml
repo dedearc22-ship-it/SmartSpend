@@ -1,0 +1,22 @@
+name: SmartSpend Java Tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Compile
+        run: javac SmartSpend.java SmartSpendTest.java
+
+      - name: Run tests
+        run: java -ea SmartSpendTest
