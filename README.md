@@ -1,15 +1,15 @@
-## Project Development
+## About My Project
 
-SmartSpend is an AI-assisted Java portfolio project focused on personal finance management and practical programming concepts.
+I started SmartSpend as a personal project to explore how Java can be used to solve everyday problems, such as managing expenses and tracking monthly budgets.
 
-My contributions include project planning, initial application testing in BlueJ, identifying input-validation issues, and publishing the project on GitHub.
+I tested the initial version in BlueJ and identified areas that needed improvement, including input validation. I used ChatGPT to assist with coding, debugging, and developing additional features.
 
-ChatGPT assisted with code implementation, automated testing, and documentation.
+This project gave me an opportunity to explore practical applications of Java outside the classroom.
 
 ## Future Improvements
 
-- Individual transaction history
-- Expense editing and deletion
-- Graphical user interface
-- Historical spending reports
-- Additional local testing
+- Add a graphical user interface.
+- Allow users to edit and delete expenses.
+- Add monthly spending reports.
+- Improve transaction tracking.
+- Perform additional testing.
