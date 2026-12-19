@@ -1,0 +1,14 @@
+# Private financial data
+*.properties
+*.csv
+
+# Java compiled files
+*.class
+
+# BlueJ files
+*.ctxt
+package.bluej
+package.bluej.bak
+
+# macOS system files
+.DS_Store
